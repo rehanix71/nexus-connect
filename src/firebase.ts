@@ -3,12 +3,12 @@ import { getFirestore } from "firebase/firestore";
 import { getAuth, GoogleAuthProvider } from "firebase/auth";
 
 const firebaseConfig = {
-  apiKey: "AIzaSyCv6ZAN2y5bI6hS7WWIb56MrP3iZTG_kbY",
-  authDomain: "my-crud-app-3d948.firebaseapp.com",
-  projectId: "my-crud-app-3d948",
-  storageBucket: "my-crud-app-3d948.firebasestorage.app",
-  messagingSenderId: "1047304411123",
-  appId: "1:1047304411123:web:2ab0328c3408d96c306486"
+  apiKey: "AIzaSyBD5ja6zQrV76CqsiGmfuR6l1xOZgB3E3U",
+  authDomain: "nexus-connect-22afc.firebaseapp.com",
+  projectId: "nexus-connect-22afc",
+  storageBucket: "nexus-connect-22afc.firebasestorage.app",
+  messagingSenderId: "136844165948",
+  appId: "1:136844165948:web:892f6c6cac289e9a5a9439"
 };
 
 const app = initializeApp(firebaseConfig);

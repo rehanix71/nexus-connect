@@ -2,7 +2,7 @@
 
 A full-stack team workspace built with **React**, **TypeScript** and **Firebase**: role-based task management with a drag-and-drop Kanban board, real-time one-to-one chat with AI content moderation, an LLM-powered planning assistant, and a live analytics dashboard.
 
-**Live demo:** https://nexus-connect-seven.vercel.app
+**Live demo:** https://nexus-connect-nu.vercel.app
 
 [![CI](https://github.com/rehanix71/nexus-connect/actions/workflows/ci.yml/badge.svg)](https://github.com/rehanix71/nexus-connect/actions/workflows/ci.yml)
 ![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)
@@ -175,4 +175,4 @@ firebase deploy --only firestore:rules
        ![Analytics dashboard](docs/dashboard.png)
 -->
 
-> _Screenshots coming soon — the app ships with a light/dark theme toggle, an agentic AI planning flow, and an AI moderation review queue. See the [live demo](https://nexus-connect-seven.vercel.app)._
+> _Screenshots coming soon — the app ships with a light/dark theme toggle, an agentic AI planning flow, and an AI moderation review queue. See the [live demo](https://nexus-connect-nu.vercel.app)._
